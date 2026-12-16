@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Goals | John Khalil</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="binary-background" id="binaryBackground" aria-hidden="true"></div>
+
+    <div class="container">
+        <header class="site-header">
+            <h1>John Khalil</h1>
+            <p class="tagline">"Being curious, non-stop proven growth, and as close to 100% talent utilization as possible."</p>
+        </header>
+
+        <nav aria-label="Portfolio pages">
+            <ul>
+                <li><a href="resume.html">Résumé</a></li>
+                <li><a href="cover-letter.html">Cover Letter</a></li>
+                <li><a href="career-goals.html" aria-current="page">Career Goals</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="glass-card" id="goals">
+                <h2>Career Goals</h2>
+                <p>
+                    My short-term goal is to complete my Bachelor of Science in
+                    Computer Science at Western Governors University in August 2027
+                    and move into a technical role building software and web
+                    solutions. [TODO(you): name 1–2 target job titles, such as
+                    software development engineer, web developer, or systems engineer.]
+                </p>
+                <p>
+                    Long term, I want to grow into a senior technical role that
+                    connects software, data, and operations, building useful tools
+                    with no unnecessary complexity. I will measure progress by
+                    shipping projects like <em>code181.com</em>, completing my CS
+                    degree, and landing my first technical role after graduation.
+                </p>
+            </section>
+
+            <section class="glass-card" id="media">
+                <h2>Professional Media</h2>
+                <!--
+                    Rubric C: image, audio, and video must be LOCAL files.
+                    Replace the three placeholders in media/ with your own
+                    professional content before submitting.
+                -->
+                <div class="media-grid">
+                    <figure>
+                        <img src="media/headshot.png" alt="Professional portrait of John Khalil" width="320">
+                        <figcaption>John Khalil — aspiring web developer.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <audio controls src="media/intro.mp3">
+                            Your browser does not support the audio element.
+                        </audio>
+                        <figcaption>A short audio introduction.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <video controls width="480">
+                            <source src="media/intro.mp4" type="video/mp4">
+                            Your browser does not support the video element.
+                        </video>
+                        <figcaption>A short video introduction.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="glass-card" id="contact-form">
+                <h2>Contact Me</h2>
+                <!-- Rubric C: form action must be exactly this URL -->
+                <form action="https://wp.zybooks.com/form-viewer.php" method="get">
+                    <div class="form-row">
+                        <label for="first-name">First name</label>
+                        <input type="text" id="first-name" name="first-name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="last-name">Last name</label>
+                        <input type="text" id="last-name" name="last-name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="company">Company name</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <fieldset>
+                        <legend>Best contact time</legend>
+                        <div class="radio-group">
+                            <label><input type="radio" name="contact-time" value="am"> a.m.</label>
+                            <label><input type="radio" name="contact-time" value="pm"> p.m.</label>
+                            <label><input type="radio" name="contact-time" value="anytime" checked> anytime</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-row">
+                        <label for="contact-method">Preferred contact method</label>
+                        <select id="contact-method" name="contact-method">
+                            <option value="phone">phone</option>
+                            <option value="email">email</option>
+                            <option value="text">text</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="button">Submit</button>
+                </form>
+            </section>
+
+            <section class="glass-card" id="references">
+                <h2>References</h2>
+                <!--
+                    Rubric E: required only for content you quote, paraphrase,
+                    or summarize (including stock media). Add an in-text marker
+                    like <a class="citation" href="#ref-1">[1]</a> next to the
+                    sentence it supports, then list the source below with
+                    author, date, title, and source location.
+                    If every word and media file is your own, you can remove
+                    this section.
+                -->
+                <ol class="references">
+                    <li id="ref-1">[Author]. ([Year]). [Title of page or media]. [Site or Publisher]. [URL]</li>
+                </ol>
+            </section>
+        </main>
+
+        <footer class="glass-card site-footer">
+            <p>&copy; 2026 <span>John Khalil</span> &middot;
+                <a href="https://www.linkedin.com/in/john-khalil-aa2020241/" target="_blank" rel="noopener">LinkedIn</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

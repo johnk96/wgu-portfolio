@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résumé | John Khalil</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="binary-background" id="binaryBackground" aria-hidden="true"></div>
+
+    <div class="container">
+        <header class="site-header">
+            <h1>John Khalil</h1>
+            <p class="tagline">"Being curious, non-stop proven growth, and as close to 100% talent utilization as possible."</p>
+        </header>
+
+        <nav aria-label="Portfolio pages">
+            <ul>
+                <li><a href="resume.html" aria-current="page">Résumé</a></li>
+                <li><a href="cover-letter.html">Cover Letter</a></li>
+                <li><a href="career-goals.html">Career Goals</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="glass-card" id="summary">
+                <h2>Professional Summary</h2>
+                <!-- Rubric A: span, paragraph, strong, em -->
+                <p>
+                    <span>Program Manager at Amazon</span> with experience in capacity
+                    management, data analysis, and global site launches, now focused on
+                    building no-frills software and web solutions. Currently pursuing a
+                    <strong>B.S. in Computer Science at Western Governors University</strong>
+                    (expected August 2027), bringing
+                    <em>analytical thinking, operations experience, and clean code</em>
+                    to every project.
+                </p>
+                <!-- Rubric A: div that the inline JavaScript below populates with the current date -->
+                <div id="current-date"></div>
+            </section>
+
+            <section class="glass-card" id="experience">
+                <h2>Experience</h2>
+
+                <!-- Rubric A: article (repeat for each role) -->
+                <article class="job">
+                    <h3>Program Manager I — Amazon</h3>
+                    <p>Nashville, TN | Feb 2026–Present</p>
+                    <ul>
+                        <li>Manage stakeholder relationships and supply chain operations for new site launches within Global Engineering Services.</li>
+                        <li>[TODO(you): add a measurable result from your Program Manager I work.]</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Administrative Support IV — Amazon</h3>
+                    <p>Nashville, TN | May 2024–Feb 2026</p>
+                    <ul>
+                        <li>Supported capacity management and configuration for Amazon's fulfillment network on the central launch team.</li>
+                        <li>Partnered with subject matter experts building specialized tools and software, standard operating procedures, and sustainable practices for launches worldwide.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Bin Meister / Data Analyst — Amazon</h3>
+                    <p>Jacksonville, FL | May 2023–May 2024</p>
+                    <ul>
+                        <li>Managed warehouse capacity so the fulfillment center used its available space to full potential.</li>
+                        <li>Monitored and connected pick paths to reduce associate travel distance and tracked bin health and quality metrics.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Process Lead — Amazon</h3>
+                    <p>United States | Feb 2022–May 2023</p>
+                    <ul>
+                        <li>[TODO(you): describe one process improvement you led or a result you delivered.]</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Tech Deploy Consultant — iKemo (Part-time)</h3>
+                    <p>Remote | Jul 2024–Present</p>
+                    <ul>
+                        <li>[TODO(you): describe the systems you deploy or support.]</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Computer Repair Technician — iFixNSell</h3>
+                    <p>Orlando, FL | Jul 2020–Nov 2021</p>
+                    <ul>
+                        <li>[TODO(you): describe the repairs, diagnostics, or customer work you handled.]</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="glass-card" id="education">
+                <h2>Education &amp; Training</h2>
+                <!-- Rubric A: table with caption, 4 columns, at least 3 rows -->
+                <table>
+                    <caption>Education and training history</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Institution</th>
+                            <th scope="col">Program</th>
+                            <th scope="col">Year</th>
+                            <th scope="col">Location</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- TODO(you): LinkedIn shows a third education entry; confirm institution names. -->
+                        <tr>
+                            <td>Western Governors University</td>
+                            <td>B.S. Computer Science (includes Web Development Foundations, D276)</td>
+                            <td>Mar 2025–Aug 2027</td>
+                            <td>Online</td>
+                        </tr>
+                        <tr>
+                            <td>[Institution Name]</td>
+                            <td>Business Administration and Management, General (Business Information Systems)</td>
+                            <td>Sep 2015–May 2017</td>
+                            <td>[City, State]</td>
+                        </tr>
+                        <tr>
+                            <td>[School or Platform]</td>
+                            <td>[Degree, Certificate, or Course]</td>
+                            <td>[Year]</td>
+                            <td>[City, State or Online]</td>
+                        </tr>
+                        <tr>
+                            <td>[School or Platform]</td>
+                            <td>[Degree, Certificate, or Course]</td>
+                            <td>[Year]</td>
+                            <td>[City, State or Online]</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="glass-card" id="skills">
+                <h2>Technical Skills</h2>
+                <!-- Rubric A: ordered or unordered list -->
+                <ul class="skills">
+                    <li><strong>HTML</strong> — semantic page structure</li>
+                    <li><strong>CSS</strong> — layout, glassmorphism, responsive design</li>
+                    <li><strong>JavaScript</strong> — DOM scripting and animation</li>
+                    <li><strong>Java</strong> — programming fundamentals</li>
+                    <li><strong>Analysis &amp; Operations</strong> — capacity management, problem solving, Microsoft Excel</li>
+                    <li><strong>Git &amp; GitHub</strong> — version control and deployment</li>
+                </ul>
+            </section>
+
+            <!-- Rubric A: line break lives in the contact block; horizontal rule separates content -->
+            <hr>
+
+            <section class="glass-card" id="contact">
+                <h2>Contact</h2>
+                <p>
+                    Email: <a href="mailto:john@code181.com">john@code181.com</a><br>
+                    Portfolio: <a href="https://code181.com">code181.com</a>
+                </p>
+            </section>
+        </main>
+
+        <footer class="glass-card site-footer">
+            <p>&copy; 2026 <span>John Khalil</span> &middot;
+                <a href="https://www.linkedin.com/in/john-khalil-aa2020241/" target="_blank" rel="noopener">LinkedIn</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // Rubric A: inline JavaScript populates the current date in the div above.
+        const dateTarget = document.getElementById('current-date');
+        const today = new Date();
+        dateTarget.textContent = 'Today is ' + today.toLocaleDateString('en-US', {
+            weekday: 'long',
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+
+        // Rubric A: inline JavaScript writes a value to the console.
+        console.log('Résumé page loaded successfully for John Khalil.');
+    </script>
+</body>
+</html>

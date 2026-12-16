@@ -1,0 +1,353 @@
+/* =========================================================
+   style.css - external stylesheet linked to all 3 pages
+   Rubric D components are labeled with "Rubric D:" comments.
+   ========================================================= */
+
+:root {
+    --primary: #87CEFA;
+    --secondary: #FFA07A;
+    --bg: #0a0a0a;
+    --glass: rgba(255, 255, 255, 0.08);
+    --text: #ffffff;
+}
+
+/* Rubric D: universal selector */
+* {
+    box-sizing: border-box;
+    margin: 0;                 /* Rubric D: margin property */
+    padding: 0;                /* Rubric D: padding property */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Rubric D: element selector */
+body {
+    background-color: var(--bg);   /* Rubric D: background-color property */
+    color: var(--text);            /* Rubric D: color property */
+    font-family: 'Inter', Arial, sans-serif; /* Rubric D: font property */
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.75rem;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+p {
+    margin-bottom: 1rem;\n}
+
+a {
+    color: var(--primary);
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---------- ambient binary background ---------- */
+
+.binary-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.binary {
+    position: absolute;
+    top: -120px;
+    color: rgba(135, 206, 250, 0.12);
+    font-family: monospace;
+    font-size: 1.1rem;
+    white-space: nowrap;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+    from { transform: translateY(0); }
+    to   { transform: translateY(120vh); }
+}
+
+/* ---------- layout ---------- */
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.site-header {
+    padding: 1rem 0 1.5rem;
+}
+
+.tagline {
+    font-style: italic;        /* Rubric D: font-style property */
+    color: var(--secondary);
+}
+
+/* Rubric D: class selector */
+.glass-card {
+    background: var(--glass);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.12); /* Rubric D: border property */
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    padding: 1.75rem;
+}
+
+/* Rubric D: descendant selector (.glass-card h2, nav ul, .radio-group label) */
+.glass-card h2 {
+    color: var(--primary);
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+
+.glass-card h3 {
+    color: var(--primary);
+    font-size: 1.1rem;
+    margin: 1rem 0 0.25rem;
+}
+
+/* Rubric D: id selector */
+#current-date {
+    color: var(--primary);
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+}
+
+/* ---------- navigation ---------- */
+
+/* Rubric D: descendant selector */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;          /* Rubric D: list-style property */
+    margin-bottom: 1.5rem;
+}
+
+nav a {
+    background: var(--glass);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    color: var(--text);
+    display: block;
+    padding: 0.6rem 1.1rem;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Rubric D: pseudo-class selector */
+nav a:hover,
+nav a:focus-visible,
+nav a[aria-current="page"] {
+    background: var(--primary);
+    color: var(--bg);
+}
+
+/* ---------- resume content ---------- */
+
+.job {
+    margin-bottom: 1.25rem;
+}
+
+.skills {
+    list-style: square;        /* Rubric D: list-style property */
+    margin-left: 1.5rem;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 1.5rem 0;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+caption {
+    color: var(--secondary);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+th,
+td {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+}
+
+thead {
+    background: rgba(135, 206, 250, 0.15);
+}
+
+/* ---------- media (career goals) ---------- */
+
+.media-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+    opacity: 0.85;
+}
+
+audio {
+    width: 100%;
+}
+
+video {
+    background: #000;
+    border-radius: 12px;
+    width: 100%;
+}
+
+/* ---------- form (career goals) ---------- */
+
+form {
+    display: grid;
+    gap: 1rem;
+}
+
+.form-row {
+    display: grid;
+    gap: 0.35rem;
+}
+
+label,
+legend {
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    color: var(--text);
+    font: inherit;
+    padding: 0.65rem;
+    width: 100%;
+}
+
+/* Rubric D: pseudo-class selector */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary);
+    outline: 2px solid var(--primary);
+    outline-offset: 1px;
+}
+
+fieldset {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+/* Rubric D: descendant selector */
+.radio-group label {
+    font-weight: 400;
+}
+
+.button {
+    background: var(--glass);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: var(--text);
+    cursor: pointer;
+    font: inherit;
+    justify-self: start;
+    padding: 0.75rem 1.75rem;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Rubric D: pseudo-class selector */
+.button:hover,
+.button:focus-visible {
+    background: var(--primary);
+    color: var(--bg);
+}
+
+/* ---------- references + footer ---------- */
+
+.references {
+    list-style: decimal;       /* Rubric D: list-style property */
+    margin-left: 1.5rem;
+}
+
+.citation {
+    font-size: 0.8rem;
+    vertical-align: super;
+}
+
+.site-footer {
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+/* ---------- responsive (mobile web development) ---------- */
+
+@media (max-width: 640px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .binary {
+        display: none;
+    }
+}
