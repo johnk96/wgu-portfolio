@@ -30,5 +30,5 @@ Open <http://localhost:8000>.
 ## Submission package
 
 The WGU archive contains `resume.html`, `cover-letter.html`,
-`career-goals.html`, `style.css`, `script.js`, and the `media/` directory.
+`career-goals.html`, `style.css`, and the `media/` directory.
 The root `index.html` and this README support the public GitHub Pages site.

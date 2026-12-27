@@ -5,11 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Résumé | John Khalil</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="binary-background" id="binaryBackground" aria-hidden="true"></div>
-
     <div class="container">
         <header class="site-header">
             <h1>John Khalil</h1>
@@ -25,9 +22,8 @@
         </nav>
 
         <main>
-            <section class="glass-card" id="summary">
+            <section id="summary">
                 <h2>Professional Summary</h2>
-                <!-- Rubric A: span, paragraph, strong, em -->
                 <p>
                     <span>Launch Program Manager at Amazon</span> with experience in capacity
                     management, data analysis, and global site launches, now focused on
@@ -37,14 +33,12 @@
                     <em>analytical thinking, operations experience, and clean code</em>
                     to every project.
                 </p>
-                <!-- Rubric A: div that the inline JavaScript below populates with the current date -->
                 <div id="current-date"></div>
             </section>
 
-            <section class="glass-card" id="experience">
+            <section id="experience">
                 <h2>Experience</h2>
 
-                <!-- Rubric A: article (repeat for each role) -->
                 <article class="job">
                     <h3>Program Manager I — Amazon</h3>
                     <p>Nashville, TN | Feb 2026–Present</p>
@@ -96,9 +90,8 @@
                 </article>
             </section>
 
-            <section class="glass-card" id="education">
+            <section id="education">
                 <h2>Education &amp; Training</h2>
-                <!-- Rubric A: table with caption, 4 columns, at least 3 rows -->
                 <table>
                     <caption>Education and training history</caption>
                     <thead>
@@ -132,23 +125,21 @@
                 </table>
             </section>
 
-            <section class="glass-card" id="skills">
+            <section id="skills">
                 <h2>Technical Skills</h2>
-                <!-- Rubric A: ordered or unordered list -->
                 <ul class="skills">
                     <li><strong>HTML</strong> — semantic page structure</li>
-                    <li><strong>CSS</strong> — layout, glassmorphism, responsive design</li>
-                    <li><strong>JavaScript</strong> — DOM scripting and animation</li>
+                    <li><strong>CSS</strong> — page layout and responsive styling</li>
+                    <li><strong>JavaScript</strong> — inline date display and console output</li>
                     <li><strong>Java</strong> — programming fundamentals</li>
                     <li><strong>Analysis &amp; Operations</strong> — capacity management, problem solving, Microsoft Excel</li>
                     <li><strong>Git &amp; GitHub</strong> — version control and deployment</li>
                 </ul>
             </section>
 
-            <!-- Rubric A: line break lives in the contact block; horizontal rule separates content -->
             <hr>
 
-            <section class="glass-card" id="contact">
+            <section id="contact">
                 <h2>Contact</h2>
                 <p>
                     Email: <a href="mailto:john@code181.com">john@code181.com</a><br>
@@ -157,7 +148,7 @@
             </section>
         </main>
 
-        <footer class="glass-card site-footer">
+        <footer class="site-footer">
             <p>&copy; 2026 <span>John Khalil</span> &middot;
                 <a href="https://www.linkedin.com/in/john-khalil-aa2020241/" target="_blank" rel="noopener">LinkedIn</a>
             </p>
@@ -165,7 +156,6 @@
     </div>
 
     <script>
-        // Rubric A: inline JavaScript populates the current date in the div above.
         const dateTarget = document.getElementById('current-date');
         const today = new Date();
         dateTarget.textContent = 'Today is ' + today.toLocaleDateString('en-US', {
@@ -175,7 +165,6 @@
             day: 'numeric'
         });
 
-        // Rubric A: inline JavaScript writes a value to the console.
         console.log('Résumé page loaded successfully for John Khalil.');
     </script>
 </body>

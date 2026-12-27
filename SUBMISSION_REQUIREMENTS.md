@@ -98,7 +98,7 @@ portfolio) are allowed.
 From the repo root:
 
 ```sh
-zip -r khalil_portfolio.zip resume.html cover-letter.html career-goals.html style.css script.js media
+zip -r khalil_portfolio.zip resume.html cover-letter.html career-goals.html style.css media
 ```
 
 Then upload `khalil_portfolio.zip` to the WGU submission page, wait for the
