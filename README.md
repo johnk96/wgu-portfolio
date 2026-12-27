@@ -1,0 +1,34 @@
+# John Khalil — Web Development Portfolio
+
+A three-page portfolio built with plain HTML, CSS, and JavaScript for WGU's
+Web Development Foundations (D276) performance assessment.
+
+**Live site:** https://johnk96.github.io/wgu-portfolio/
+
+## Pages
+
+- [Résumé](resume.html)
+- [Cover Letter](cover-letter.html)
+- [Career Goals](career-goals.html)
+
+## Implementation
+
+- Semantic HTML5 with a shared external stylesheet
+- Responsive CSS layout and accessible form controls
+- Inline JavaScript for the résumé date and console message
+- Local image, audio, and video assets; no frameworks or online media
+- Original monogram artwork and an original narrated introduction
+
+## Preview locally
+
+```sh
+python3 -m http.server 8000
+```
+
+Open <http://localhost:8000>.
+
+## Submission package
+
+The WGU archive contains `resume.html`, `cover-letter.html`,
+`career-goals.html`, `style.css`, `script.js`, and the `media/` directory.
+The root `index.html` and this README support the public GitHub Pages site.

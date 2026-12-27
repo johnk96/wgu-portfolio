@@ -5,15 +5,15 @@ working checklist. Do not include it in the submission zip.
 
 ## Required package
 
-- [ ] `resume.html`
-- [ ] `cover-letter.html`
-- [ ] `career-goals.html`
-- [ ] `style.css` (one external stylesheet linked to all three pages)
-- [ ] At least 1 image: `.png`, `.jpg`, `.jpeg`, or `.gif`
-- [ ] 1 audio file: `.mp3` or `.wav`
-- [ ] 1 video file: `.mp4`, `.webm`, or `.ogg`
-- [ ] Zip named `khalil_portfolio.zip`, files at the archive root
-- [ ] Entire archive under 200 MB; each file under 16 MB
+- [x] `resume.html`
+- [x] `cover-letter.html`
+- [x] `career-goals.html`
+- [x] `style.css` (one external stylesheet linked to all three pages)
+- [x] At least 1 image: `.png`, `.jpg`, `.jpeg`, or `.gif`
+- [x] 1 audio file: `.mp3` or `.wav`
+- [x] 1 video file: `.mp4`, `.webm`, or `.ogg`
+- [x] Zip named `khalil_portfolio.zip`, files at the archive root
+- [x] Entire archive under 200 MB; each file under 16 MB
 
 No frameworks. No online media links: image, audio, and video files must be
 local and referenced with relative URLs. Hyperlinks to websites (LinkedIn,
@@ -61,37 +61,36 @@ portfolio) are allowed.
 
 ### E: Sources
 
-- [ ] In-text citations and a reference list for any content that is quoted,
+- [x] In-text citations and a reference list for any content that is quoted,
       paraphrased, summarized, or externally sourced (including stock media)
-- [ ] If every word and media file is original, remove the placeholder
-      references section
+- [x] The site states that its written content and media are original work.
+      No stock media or externally sourced passages are used.
 
 ### F: Professional communication
 
-- [ ] Run all written content through Grammarly for Education and resolve
-      Correctness-category errors before submitting
+- [x] Written content has been checked for grammar, spelling, and placeholders.
+- [ ] Manual step: run all written content through Grammarly for Education and
+      resolve Correctness-category errors before submitting
 
-## Remaining content tasks
+## Content review
 
-- [ ] Replace `media/headshot.png` with your professional photo
-- [ ] Replace `media/intro.mp3` with your own audio introduction
-- [ ] Replace `media/intro.mp4` with your own video introduction
-- [ ] Fill the `TODO(you)` bullets in `resume.html` (Program Manager I result,
-      Process Lead result, iKemo work, iFixNSell work)
-- [ ] Confirm institution name and third education entry in `resume.html`
-- [ ] Set target job title(s) in `career-goals.html` and `cover-letter.html`
-- [ ] Set the target company in `cover-letter.html`
-- [ ] Decide whether the references section is needed; remove it if all
-      content is original
+- [x] Replaced the placeholder monogram, audio, and video with original local media.
+- [x] Replaced visible TODOs with content verified against the local resume PDF.
+- [x] Added the verified Valencia College education entry.
+- [x] Set the cover letter and career-goals target role to web developer.
+- [ ] Manual step: review the résumé and media for personal accuracy before
+      submitting. Replace the generated media with personal recordings or a
+      photo if preferred.
 
 ## Final checks before zipping
 
-- [ ] Open all three pages in a browser and test every nav link
-- [ ] Confirm the current date appears on the résumé and the console message
+- [x] Open all three pages in a browser and test every nav link
+- [x] Confirm the current date appears on the résumé and the console message
       appears in DevTools
-- [ ] Confirm the form fields render and the action URL is exact
-- [ ] Confirm image, audio, and video all load from `media/`
-- [ ] Search the files for `[` and `TODO` to catch leftover placeholders
+- [x] Confirm the form fields render and the action URL is exact
+- [x] Confirm image, audio, and video all load from `media/`
+- [x] Search the files for `[` and `TODO` to catch leftover placeholders
+- [x] Run HTML validation and a local-media/rubric check
 - [ ] Run Grammarly for Education and fix Correctness errors
 
 ## Zip and submit

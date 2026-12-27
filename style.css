@@ -46,7 +46,8 @@ h1 {
 }
 
 p {
-    margin-bottom: 1rem;\n}
+    margin-bottom: 1rem;
+}
 
 a {
     color: var(--primary);
