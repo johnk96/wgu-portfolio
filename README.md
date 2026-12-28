@@ -1,7 +1,9 @@
 # John Khalil — Web Development Portfolio
 
 A three-page portfolio built with plain HTML, CSS, and JavaScript for WGU's
-Web Development Foundations (D276) performance assessment.
+Web Development Foundations (D276) performance assessment. The content focuses
+on launch program management, cross-functional delivery, and a transition into
+technical program and product management.
 
 **Live site:** https://johnk96.github.io/wgu-portfolio/
 
