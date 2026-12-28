@@ -33,4 +33,4 @@ Open <http://localhost:8000>.
 
 The WGU archive contains `resume.html`, `cover-letter.html`,
 `career-goals.html`, `style.css`, and the `media/` directory.
-The root `index.html` and this README support the public GitHub Pages site.
+The root `index.html` is a copy of `resume.html` so the résumé is the default page of the public GitHub Pages site. Keep the two in sync.

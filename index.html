@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Khalil | Web Development Portfolio</title>
+    <title>John Khalil | Résumé</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,32 +11,171 @@
         <header class="site-header">
             <p class="signature" aria-hidden="true">JK</p>
             <h1>John Khalil</h1>
-            <p class="tagline">Launch Leadership &middot; Product Thinking &middot; Technical Delivery</p>
+            <p class="tagline">"Being curious, non-stop proven growth, and as close to 100% talent utilization as possible."</p>
         </header>
 
-        <main>
-            <section>
-                <h2>Welcome</h2>
-                <p>
-                    Thank you for visiting my portfolio. It brings together my
-                    launch leadership experience, technical program management
-                    interests, and web development work. Choose a page below to
-                    read my résumé, cover letter, and career goals.
-                </p>
+        <nav aria-label="Portfolio pages">
+            <ul>
+                <li><a href="resume.html" aria-current="page">Résumé</a></li>
+                <li><a href="cover-letter.html">Cover Letter</a></li>
+                <li><a href="career-goals.html">Career Goals</a></li>
+            </ul>
+        </nav>
 
-                <nav aria-label="Portfolio pages">
+        <main>
+            <section id="summary">
+                <h2>Professional Summary</h2>
+                <p>
+                    <span>Launch Program Manager at Amazon</span> and the primary
+                    point of contact for Amazon project managers, third-party vendor
+                    managers, construction managers and their general contractors,
+                    and the customer's general manager and senior operations team.
+                    I coordinate global engineering delivery, translate technical
+                    and operational requirements, and help the site prepare for day one.
+                </p>
+                <p>
+                    I identify risk early, bring the right specialists into the room,
+                    and turn complex delivery requirements into clear decisions. A
+                    generalist who can go deep where needed, I am pursuing a
+                    <strong>B.S. in Computer Science at Western Governors University</strong>
+                    while preparing for <em>technical program management and product
+                    management</em> roles.
+                </p>
+                <div id="current-date"></div>
+            </section>
+
+            <section id="experience">
+                <h2>Experience</h2>
+
+                <article class="job">
+                    <h3>Program Manager I — Amazon</h3>
+                    <p>Nashville, TN | Feb 2026–Present</p>
                     <ul>
-                        <li><a href="resume.html">Résumé</a></li>
-                        <li><a href="cover-letter.html">Cover Letter</a></li>
-                        <li><a href="career-goals.html">Career Goals</a></li>
+                        <li>Serve as the primary point of contact for Amazon project managers, third-party vendor managers, construction managers, general contractors, and the customer's general manager and senior operations team.</li>
+                        <li>Translate global engineering deliverables into operational readiness plans, advise site leadership on what to expect, and align construction, vendor, and Amazon teams on day-one requirements.</li>
+                        <li>Identify launch risks early and convene the right specialists to resolve them.</li>
                     </ul>
-                </nav>
+                </article>
+
+                <article class="job">
+                    <h3>Administrative Support IV — Amazon</h3>
+                    <p>Nashville, TN | May 2024–Feb 2026</p>
+                    <ul>
+                        <li>Supported capacity management and configuration for Amazon's fulfillment network on the central launch team.</li>
+                        <li>Partnered with subject matter experts building specialized tools and software, standard operating procedures, and sustainable practices for launches worldwide.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Bin Meister / Data Analyst — Amazon</h3>
+                    <p>Jacksonville, FL | May 2023–May 2024</p>
+                    <ul>
+                        <li>Managed warehouse capacity so the fulfillment center used its available space to full potential.</li>
+                        <li>Monitored and connected pick paths to reduce associate travel distance and tracked bin health and quality metrics.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Process Lead — Amazon</h3>
+                    <p>United States | Feb 2022–May 2023</p>
+                    <ul>
+                        <li>Led process work for Amazon operations across the United States.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Tech Deploy Consultant — iKemo (Part-time)</h3>
+                    <p>Remote | Jul 2024–Present</p>
+                    <ul>
+                        <li>Provide remote technology deployment consulting for iKemo clients.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <h3>Computer Repair Technician — iFixNSell</h3>
+                    <p>Orlando, FL | Jul 2020–Nov 2021</p>
+                    <ul>
+                        <li>Provided computer repair and technical support in Orlando, Florida.</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section id="education">
+                <h2>Education &amp; Training</h2>
+                <table>
+                    <caption>Education and training history</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Institution</th>
+                            <th scope="col">Program</th>
+                            <th scope="col">Year</th>
+                            <th scope="col">Location</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Western Governors University</td>
+                            <td>B.S. Computer Science</td>
+                            <td>Mar 2025–Aug 2027</td>
+                            <td>Online</td>
+                        </tr>
+                        <tr>
+                            <td>Valencia College</td>
+                            <td>A.A. Computer Science</td>
+                            <td>2019–2022</td>
+                            <td>Orlando, FL</td>
+                        </tr>
+                        <tr>
+                            <td>Helwan University</td>
+                            <td>Business Information Systems, Business Administration and Management</td>
+                            <td>2015–2017</td>
+                            <td>Cairo, Egypt</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="skills">
+                <h2>Technical Skills</h2>
+                <ul class="skills">
+                    <li><strong>Technical Program Management</strong> — launch coordination, risk identification, and cross-functional delivery</li>
+                    <li><strong>Product &amp; Operations</strong> — operational readiness, stakeholder alignment, and customer communication</li>
+                    <li><strong>Communication</strong> — translating technical and operational requirements across disciplines</li>
+                    <li><strong>Web Foundations</strong> — semantic HTML, CSS, and inline JavaScript</li>
+                    <li><strong>Data &amp; Tools</strong> — capacity analysis, Excel, Git, GitHub, and Java fundamentals</li>
+                </ul>
+            </section>
+
+            <hr>
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <p>
+                    Email: <a href="mailto:khalil96john@gmail.com">khalil96john@gmail.com</a><br>
+                    Phone: <a href="tel:14075296663">+1&nbsp;(407)&nbsp;529&#8209;6663</a><br>
+                </p>
             </section>
         </main>
 
         <footer class="site-footer">
-            <p>&copy; 2026 <span>John Khalil</span> &middot; Launch leadership. Product thinking. Technical delivery.</p>
+            <p>&copy; 2026 <span>John Khalil</span> &middot; Launch leadership. Product thinking. Technical delivery. &middot;
+                <a href="https://www.linkedin.com/in/john-khalil-aa2020241/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="Sample Work">code181.com</a>
+            </p>
         </footer>
     </div>
+
+    <script>
+        const dateTarget = document.getElementById('current-date');
+        const today = new Date();
+        dateTarget.textContent = 'Today is ' + today.toLocaleDateString('en-US', {
+            weekday: 'long',
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+
+        console.log('Résumé page loaded successfully for John Khalil.');
+    </script>
 </body>
 </html>
