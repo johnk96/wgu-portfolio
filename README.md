@@ -5,7 +5,7 @@ Web Development Foundations (D276) performance assessment. The content focuses
 on launch program management, cross-functional delivery, and a transition into
 technical program and product management.
 
-**Live site:** https://johnk96.github.io/wgu-portfolio/
+**Live site:** https://portfolio.code181.com/
 
 ## Pages
 
